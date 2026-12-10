@@ -1,0 +1,2286 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bab's Coffee | Kahve, Güzel Anlar ve Samimi Bir Atmosfer</title>
+
+    <!-- SEO Meta etiketleri -->
+    <meta name="description"
+        content="Bab's Coffee - Nitelikli specialty kahve, taze ikramlar ve samimi bir mahalle kafe atmosferi. Bir kahve için uğra, biraz daha uzun kal.">
+    <meta name="keywords"
+        content="Bab's Coffee, specialty coffee, kahve, kafe, mahalle kahvecisi, espresso, cold brew, nitelikli kahve, moda kafe">
+    <meta name="author" content="Bab's Coffee.co">
+
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Bab's Coffee | Good coffee, good moments">
+    <meta property="og:description" content="Kahve, güzel anlar ve samimi bir atmosfer. Bab's Coffee'yi keşfedin.">
+    <meta property="og:image" content="assets/images/bab.jpg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="site-header" id="siteHeader">
+        <div class="header-container">
+            <a href="#hero" class="brand-logo" id="headerLogo">
+                <img src="assets/images/babslogo.jpg" alt="Bab's Coffee Logo" class="brand-logo-img">
+                <span class="logo-text">Bab's Coffee</span>
+            </a>
+
+            <nav class="desktop-nav" id="desktopNav">
+                <a href="#hero" class="nav-link active">Ana Sayfa</a>
+                <a href="#about" class="nav-link">Hakkımızda</a>
+                <a href="#products" class="nav-link">Menü & Ürünler</a>
+                <a href="#gallery" class="nav-link">Galeri</a>
+                <a href="#location" class="nav-link">İletişim</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="https://www.instagram.com/babscoffee.co/" target="_blank" rel="noopener noreferrer"
+                    class="social-icon-link" title="Bab's Coffee Instagram" id="navInstagramBtn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                    </svg>
+                </a>
+                <a href="https://www.facebook.com/people/Babs-Coffee/61559856625187/" target="_blank"
+                    rel="noopener noreferrer" class="social-icon-link" title="Bab's Coffee Facebook"
+                    id="navFacebookBtn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                    </svg>
+                </a>
+                <a href="#location" class="btn-header-cta">Bize Ulaşın</a>
+
+                <button class="mobile-toggle" id="mobileMenuBtn" aria-label="Menüyü Aç">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Nav Drawer -->
+        <div class="mobile-nav-drawer" id="mobileDrawer">
+            <nav class="mobile-nav-links">
+                <a href="#hero" class="mobile-link">Ana Sayfa</a>
+                <a href="#about" class="mobile-link">Hakkımızda</a>
+                <a href="#products" class="mobile-link">Menü & Ürünler</a>
+                <a href="#gallery" class="mobile-link">Galeri</a>
+                <a href="#location" class="mobile-link">İletişim & Konum</a>
+            </nav>
+            <div class="mobile-drawer-footer">
+                <p class="mobile-tagline">“Good coffee, good moments.”</p>
+                <div class="mobile-drawer-socials">
+                    <a href="https://www.instagram.com/babscoffee.co/" target="_blank" rel="noopener noreferrer"
+                        class="btn-social-mobile">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                        </svg>
+                        <span>Instagram</span>
+                    </a>
+                    <a href="https://www.facebook.com/people/Babs-Coffee/61559856625187/" target="_blank"
+                        rel="noopener noreferrer" class="btn-social-mobile">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                        </svg>
+                        <span>Facebook</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <div class="hero-bg-wrapper">
+                <img src="assets/images/kahve.jpg" alt="Bab's Coffee Sıcak Atmosferi" class="hero-bg-img">
+                <div class="hero-overlay"></div>
+            </div>
+
+            <div class="hero-content container">
+                <div class="hero-badge animate-fade-in">
+                    <span class="badge-dot"></span>
+                    <span>Kentin Buluşma Noktası & Şehrin Kahvecisi</span>
+                </div>
+
+                <h1 class="hero-title animate-up">Bab's Coffee</h1>
+                <p class="hero-subtitle animate-up delay-1">Kahve, güzel anlar ve samimi bir atmosfer.</p>
+
+                <div class="hero-buttons animate-up delay-2">
+                    <a href="#about" class="btn btn-primary" id="heroExploreBtn">
+                        <span>Keşfet</span>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M7 17L17 7M17 7H7M17 7V17" />
+                        </svg>
+                    </a>
+                    <a href="#location" class="btn btn-secondary" id="heroLocationBtn">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                            <circle cx="12" cy="10" r="3" />
+                        </svg>
+                        <span>Konum</span>
+                    </a>
+                </div>
+            </div>
+
+            <a href="#about" class="scroll-indicator" aria-label="Aşağı Kaydır">
+                <span class="mouse-icon"></span>
+                <span class="scroll-text">Keşfet</span>
+            </a>
+        </section>
+
+        <!-- About Section -->
+        <section class="about-section section-padding" id="about">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-image-wrapper reveal-left">
+                        <div class="image-frame">
+                            <img src="assets/images/about.jpeg" alt="Bab's Coffee Baristası Kahve Hazırlarken"
+                                class="about-img">
+                            <div class="experience-badge">
+                                <span class="badge-number">100%</span>
+                                <span class="badge-text">Özenle Demlenmiş Kahve</span>
+                            </div>
+                        </div>
+                        <div class="decorative-box"></div>
+                    </div>
+
+                    <div class="about-content reveal-right">
+                        <span class="section-tag">HİKÂYEMİZ</span>
+                        <h2 class="section-title">Bab's Coffee </h2>
+
+                        <p class="lead-text">
+                            Kahve bizim için sadece sabahları uyandıran bir içecek değil; insanların bir araya geldiği,
+                            samimi sohbetlerin başladığı ve günün telaşından uzaklaşıldığı özel bir ritüeldir.
+                        </p>
+
+                        <p class="body-text">
+                            Bab's aslında, içten bir hayalin gerçege dönüşme hikayesi. Hepimiz için kahve, yalnızca bir
+                            içecek değil; sohbetin, paylaşımın ve dingin bir anın
+                            sembolüydü. Bu düşünceyle, insanların günlük hayatın koşuşturmasından uzaklaşabilecekleri,
+                            kendilerini rahat hissedebilecekleri ve dostlarıyla keyifli vakit geçirebilecekleri bir
+                            mekan oluşturmak istedik. İlk şubemizi Aydın Bulvar'da açarken temel amacımız yalnızca iyi
+                            kahve sunmak değil, aynı zamanda sıcak bir atmosfer yaratmaktı.
+                            Bu nedenle dekorasyondan menüye
+                            kadar her detayı titizlikle planladık.
+                            İnsanlar Bab's'a geldiklerinde sadece bir
+                            müşteri değil, misafir olduklarını hissetsin istedik. Bugün, Bab's'ın kısa sürede bu kadar
+                            sevilmesinin ardında da bu samimiyet ve özenin yattığını düşünüyoruz.
+                        </p>
+
+
+
+                        <div class="about-highlights">
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+            </div>
+        </section>
+
+        <!-- ==========================================================================
+             Menü ve Ürünler Bölümü (Bab's Coffee Menu & Products)
+             ========================================================================== -->
+        <section class="products-section section-padding" id="products">
+            <div class="container">
+                <!-- Section Header -->
+                <div class="section-header text-center reveal-up">
+                    <span class="section-tag">ÖZENLE HAZIRLANAN REÇETELER</span>
+                    <h2 class="section-title">Menü & İçecekler</h2>
+                    <p class="section-description">
+                        Nitelikli çekirdekler, el yapımı demlemeler ve Bab's imzalı zengin reçeteler.
+                    </p>
+                </div>
+
+                <!-- Menu Toggle Button Component -->
+                <div class="menu-toggle-wrapper text-center reveal-up">
+                    <button type="button" id="menuToggleBtn" class="menu-toggle-btn" aria-expanded="false"
+                        aria-controls="menuCollapsibleWrapper">
+                        <span class="btn-icon" aria-hidden="true">
+                            <svg class="coffee-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M18 8h1a4 4 0 0 1 0 8h-1"></path>
+                                <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path>
+                                <line x1="6" y1="1" x2="6" y2="4"></line>
+                                <line x1="10" y1="1" x2="10" y2="4"></line>
+                                <line x1="14" y1="1" x2="14" y2="4"></line>
+                            </svg>
+                        </span>
+                        <span class="btn-text">Menüyü Göster</span>
+                        <span class="btn-chevron" aria-hidden="true">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </span>
+                    </button>
+                    <p class="menu-toggle-hint" id="menuToggleHint"> <strong> Tüm kahve ve özel içecek çeşitlerimizi
+                            incelemek için tıklayın </strong> </strong></p>
+                </div>
+
+                <!-- Collapsible Menu Content (Starts Hidden/Collapsed) -->
+                <div class="menu-collapsible-wrapper" id="menuCollapsibleWrapper" style="display: none;" inert
+                    aria-hidden="true">
+                    <div class="menu-collapsible-inner" id="menuCollapsibleInner">
+
+                        <!-- Menu Controls: Live Search & Category Filter -->
+                        <div class="menu-controls-wrapper reveal-up">
+                            <!-- Search Input -->
+                            <div class="menu-search-box">
+                                <span class="search-icon" aria-hidden="true">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                        <circle cx="11" cy="11" r="8"></circle>
+                                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                                    </svg>
+                                </span>
+                                <input type="text" id="menuSearchInput" class="menu-search-input"
+                                    placeholder="Menüde içecek veya içerik ara... (örn: Latte, Cold Brew, Matcha)"
+                                    autocomplete="off">
+                                <button type="button" id="clearSearchBtn" class="clear-search-btn"
+                                    aria-label="Aramayı Temizle" style="display: none;">&times;</button>
+                            </div>
+
+                            <!-- Category Tabs with Counter -->
+                            <div class="category-tabs" id="productCategoryTabs" role="tablist">
+                                <button class="tab-btn active" data-category="all" role="tab" aria-selected="true">
+                                    <span class="tab-name">Tümü</span>
+                                    <span class="tab-count" id="count-all">0</span>
+                                </button>
+                                <button class="tab-btn" data-category="espresso" role="tab" aria-selected="false">
+                                    <span class="tab-name">Espresso Beverages</span>
+                                    <span class="tab-count">0</span>
+                                </button>
+                                <button class="tab-btn" data-category="espresso-specials" role="tab"
+                                    aria-selected="false">
+                                    <span class="tab-name">Espresso Specials</span>
+                                    <span class="tab-count">0</span>
+                                </button>
+                                <button class="tab-btn" data-category="hot-beverages" role="tab" aria-selected="false">
+                                    <span class="tab-name">Hot Beverages</span>
+                                    <span class="tab-count">0</span>
+                                </button>
+                                <button class="tab-btn" data-category="cold-beverages" role="tab" aria-selected="false">
+                                    <span class="tab-name">Cold Beverages</span>
+                                    <span class="tab-count">0</span>
+                                </button>
+                                <button class="tab-btn" data-category="iced-specials" role="tab" aria-selected="false">
+                                    <span class="tab-name">Iced Espresso Specials</span>
+                                    <span class="tab-count">0</span>
+                                </button>
+                                <button class="tab-btn" data-category="brew-bar" role="tab" aria-selected="false">
+                                    <span class="tab-name">Brew Bar</span>
+                                    <span class="tab-count">0</span>
+                                </button>
+                                <button class="tab-btn" data-category="milkshakes" role="tab" aria-selected="false">
+                                    <span class="tab-name">Milkshakes</span>
+                                    <span class="tab-count">0</span>
+                                </button>
+                                <button class="tab-btn" data-category="mocktails" role="tab" aria-selected="false">
+                                    <span class="tab-name">Bab's Mocktails</span>
+                                    <span class="tab-count">0</span>
+                                </button>
+                                <button class="tab-btn" data-category="frozens" role="tab" aria-selected="false">
+                                    <span class="tab-name">Frozens</span>
+                                    <span class="tab-count">0</span>
+                                </button>
+                                <button class="tab-btn" data-category="refreshers" role="tab" aria-selected="false">
+                                    <span class="tab-name">Refreshers</span>
+                                    <span class="tab-count">0</span>
+                                </button>
+                                <button class="tab-btn" data-category="matcha-bar" role="tab" aria-selected="false">
+                                    <span class="tab-name">Matcha Bar</span>
+                                    <span class="tab-count">0</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Barista Preference Banner -->
+                        <div class="menu-highlight-banner reveal-up">
+                            <div class="banner-pill">Barista Notu & Alternatifler</div>
+                            <p>Tüm kahvelerimizde <strong>Yulaf Sütü</strong>, <strong>Badem Sütü</strong> ve
+                                <strong>Laktozsuz
+                                    Süt</strong> tercihi mevcuttur.</p>
+                        </div>
+
+                        <!-- Products Grid -->
+                        <div class="products-grid" id="productsGrid">
+
+                            <!-- ==========================================================
+                         1. ESPRESSO BEVERAGES
+                         ========================================================== -->
+
+                            <div class="product-card reveal-up" data-category="espresso">
+                                <div class="product-badges">
+                                    <span class="product-badge">Espresso</span>
+                                    <span class="product-temp-tag">Sıcak</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Americano</h3>
+                                    <p class="product-desc">Sıcak su ile buluşan taze double shot espresso; berrak
+                                        gövdeli,
+                                        dengeli ve zengin aromalı klasik uzun içim.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Double Shot</span>
+                                    <span class="tag-chip">Klasik</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="espresso">
+                                <div class="product-badges">
+                                    <span class="product-badge">Espresso</span>
+                                    <span class="product-temp-tag">Sıcak</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Café Latte</h3>
+                                    <p class="product-desc">Aromatik espresso üzerine buharla ipeksi kıvama getirilmiş
+                                        sıcak süt
+                                        ve hafif mikro süt köpüğü.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Kadife Süt</span>
+                                    <span class="tag-chip">Yumuşak İçim</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="espresso">
+                                <div class="product-badges">
+                                    <span class="product-badge">Espresso</span>
+                                    <span class="product-temp-tag">Sıcak</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Café Mocha</h3>
+                                    <p class="product-desc">Taze çekilmiş espresso, eritilmiş zengin bitter Belçika
+                                        çikolatası
+                                        ve buharda ısıtılmış kadifemsi sütün kusursuz uyumu.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Bitter Çikolata</span>
+                                    <span class="tag-chip">Kadifemsi</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="espresso">
+                                <div class="product-badges">
+                                    <span class="product-badge">Espresso</span>
+                                    <span class="product-temp-tag">Sıcak</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Caramel Macchiato</h3>
+                                    <p class="product-desc">Doğal vanilya özütü, buharla ısıtılmış süt, zengin espresso
+                                        ve
+                                        üzerinde zengin karamel sos gezintisi.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Karamel & Vanilya</span>
+                                    <span class="tag-chip">Katmanlı Lezzet</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="espresso">
+                                <div class="product-badges">
+                                    <span class="product-badge">Espresso</span>
+                                    <span class="product-temp-tag">Sıcak</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Cortado</h3>
+                                    <p class="product-desc">Eşit oranda (1:1) yoğun espresso ve buharla ılıtılmış süt
+                                        ile kahve
+                                        karakterinin dengeli hissedildiği özel reçete.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">1:1 Dengeli</span>
+                                    <span class="tag-chip">Yoğun Kahve</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="espresso">
+                                <div class="product-badges">
+                                    <span class="product-badge">Espresso</span>
+                                    <span class="product-temp-tag">Sıcak</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Espresso Macchiato</h3>
+                                    <p class="product-desc">Yoğun gövdeli taze double espresso üzerine kondurulan
+                                        kadifemsi bir
+                                        kaşık sıcak süt köpüğü.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Süt Köpüklü</span>
+                                    <span class="tag-chip">Yoğun Gövde</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="espresso">
+                                <div class="product-badges">
+                                    <span class="product-badge">Espresso</span>
+                                    <span class="product-temp-tag">Sıcak</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">White Chocolate Mocha</h3>
+                                    <p class="product-desc">Taze espresso, eriyen kaliteli beyaz çikolata kreması ve
+                                        buharda
+                                        ısıtılmış sütün tatlı buluşması.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Beyaz Çikolata</span>
+                                    <span class="tag-chip">Tatlı Mola</span>
+                                </div>
+                            </div>
+
+                            <!-- ==========================================================
+                         2. ESPRESSO BASED SPECIALS
+                         ========================================================== -->
+
+                            <div class="product-card reveal-up" data-category="espresso-specials">
+                                <div class="product-badges">
+                                    <span class="product-badge signature-badge">İmza Reçete</span>
+                                    <span class="product-temp-tag">Sıcak / Soğuk</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Lotus Latte</h3>
+                                    <p class="product-desc">Orijinal karamelize Lotus Biscoff bisküvi kreması, aromatik
+                                        espresso
+                                        ve buharla köpürtülmüş sütün nefis buluşması.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Lotus Bisküvi</span>
+                                    <span class="tag-chip">Karamelize</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="espresso-specials">
+                                <div class="product-badges">
+                                    <span class="product-badge signature-badge">İmza Reçete</span>
+                                    <span class="product-temp-tag">Sıcak / Soğuk</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Irish Cream Latte</h3>
+                                    <p class="product-desc">İrlanda kremasının eşsiz aromatik notaları, taze espresso ve
+                                        kadifemsi sütün özel harmanı.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">İrlanda Kreması</span>
+                                    <span class="tag-chip">Aromatik</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="espresso-specials">
+                                <div class="product-badges">
+                                    <span class="product-badge signature-badge">İmza Reçete</span>
+                                    <span class="product-temp-tag">Sıcak / Soğuk</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Macadamia Latte</h3>
+                                    <p class="product-desc">Macadamia fındığı aroması, zengin espresso ve hafif yulaf
+                                        sütünün
+                                        pürüzsüz ve sağlıklı uyumu.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Macadamia Fındığı</span>
+                                    <span class="tag-chip">Yulaf Sütü</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="espresso-specials">
+                                <div class="product-badges">
+                                    <span class="product-badge signature-badge">İmza Reçete</span>
+                                    <span class="product-temp-tag">Sıcak / Soğuk</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Golden Hour Mocha</h3>
+                                    <p class="product-desc">Zengin altın karamel sosu, eritilmiş çikolata, taze espresso
+                                        ve
+                                        ipeksi sütün tatlı molası.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Karamel Sosu</span>
+                                    <span class="tag-chip">Çikolatalı</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="espresso-specials">
+                                <div class="product-badges">
+                                    <span class="product-badge signature-badge">İmza Reçete</span>
+                                    <span class="product-temp-tag">Sıcak / Soğuk</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Zebra Mocha</h3>
+                                    <p class="product-desc">Hakiki beyaz ve bitter çikolatanın katmanlı dansı, espresso
+                                        ve
+                                        kadifemsi buhar sütü.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Beyaz & Bitter</span>
+                                    <span class="tag-chip">Katmanlı Lezzet</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="espresso-specials">
+                                <div class="product-badges">
+                                    <span class="product-badge signature-badge">İmza Reçete</span>
+                                    <span class="product-temp-tag">Sıcak / Soğuk</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Tiramisu Noir Latte</h3>
+                                    <p class="product-desc">İtalyan tiramisu notaları, zengin bitter çikolata dokunuşu
+                                        ve
+                                        espressonun büyüleyici uyumu.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Tiramisu</span>
+                                    <span class="tag-chip">Bitter Çikolata</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="espresso-specials">
+                                <div class="product-badges">
+                                    <span class="product-badge signature-badge">İmza Reçete</span>
+                                    <span class="product-temp-tag">Sıcak / Soğuk</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Toffee Nut Latte</h3>
+                                    <p class="product-desc">Kavrulmuş fındık ve toffee karamel özütünün taze espresso ve
+                                        sıcak
+                                        sütle sıcak buluşması.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Kavrulmuş Fındık</span>
+                                    <span class="tag-chip">Toffee Karamel</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="espresso-specials">
+                                <div class="product-badges">
+                                    <span class="product-badge signature-badge">İmza Reçete</span>
+                                    <span class="product-temp-tag">Sıcak / Soğuk</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Pumpkin Spice Latte</h3>
+                                    <p class="product-desc">Tatlı balkabağı püresi, tarçın ve karanfil baharatları,
+                                        espresso ve
+                                        buharla ısıtılmış süt.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Balkabağı Püresi</span>
+                                    <span class="tag-chip">Baharat Harmanı</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="espresso-specials">
+                                <div class="product-badges">
+                                    <span class="product-badge signature-badge">İmza Reçete</span>
+                                    <span class="product-temp-tag">Sıcak / Soğuk</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Gingerbread Latte</h3>
+                                    <p class="product-desc">Taze zencefil ve hafif tarçın esintili zencefilli kurabiye
+                                        aroması,
+                                        aromatik espresso ve kadife süt.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Taze Zencefil</span>
+                                    <span class="tag-chip">Tarçın</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="espresso-specials">
+                                <div class="product-badges">
+                                    <span class="product-badge signature-badge">İmza Reçete</span>
+                                    <span class="product-temp-tag">Sıcak / Soğuk</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Cookie Crumble Latte</h3>
+                                    <p class="product-desc">Fırından yeni çıkmış çikolatalı kurabiye özütü, espresso ve
+                                        buharla
+                                        ısıtılmış sütün çıtır lezzeti.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Çikolatalı Kurabiye</span>
+                                    <span class="tag-chip">Çıtır Doku</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="espresso-specials">
+                                <div class="product-badges">
+                                    <span class="product-badge signature-badge">İmza Reçete</span>
+                                    <span class="product-temp-tag">Sıcak / Soğuk</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Crème Brûlée Latte</h3>
+                                    <p class="product-desc">Karamelize yanık şeker kabuğu notaları, vanilyalı krema
+                                        özütü ve
+                                        taze çekilmiş espresso.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Karamelize Şeker</span>
+                                    <span class="tag-chip">Kremamsı</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="espresso-specials">
+                                <div class="product-badges">
+                                    <span class="product-badge signature-badge">İmza Reçete</span>
+                                    <span class="product-temp-tag">Sıcak / Soğuk</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Cinnamon Mocha</h3>
+                                    <p class="product-desc">Doğal tarçın baharatı, yoğun bitter çikolata sosu, taze
+                                        espresso ve
+                                        buharda ısıtılmış süt.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Doğal Tarçın</span>
+                                    <span class="tag-chip">Bitter Çikolata</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="espresso-specials">
+                                <div class="product-badges">
+                                    <span class="product-badge signature-badge">İmza Reçete</span>
+                                    <span class="product-temp-tag">Sıcak / Soğuk</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Salted Caramel Latte</h3>
+                                    <p class="product-desc">Hafif deniz tuzu taneleriyle dengelenmiş ev yapımı tereyağlı
+                                        karamel, espresso ve kadife süt.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Tuzlu Karamel</span>
+                                    <span class="tag-chip">Deniz Tuzu</span>
+                                </div>
+                            </div>
+
+                            <!-- ==========================================================
+                         3. HOT BEVERAGES
+                         ========================================================== -->
+
+
+
+                            <div class="product-card reveal-up" data-category="hot-beverages">
+                                <div class="product-badges">
+                                    <span class="product-badge">Sıcak İçecek</span>
+                                    <span class="product-temp-tag">Sıcak</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Herbal Tea</h3>
+                                    <p class="product-desc">Özenle seçilmiş taze dağ adaçayı, ıhlamur, nane limon ve
+                                        sakinleştirici yaprak bitki çayı harmanı.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Taze Bitki Çayı</span>
+                                    <span class="tag-chip">Kafeinsiz</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="hot-beverages">
+                                <div class="product-badges">
+                                    <span class="product-badge">Sıcak İçecek</span>
+                                    <span class="product-temp-tag">Sıcak</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Hot Chocolate</h3>
+                                    <p class="product-desc">Hakiki yoğun kıvamlı çikolata ve buharla ısıtılmış sütün iç
+                                        ısıtan
+                                        geleneksel tatlı lezzeti.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Belçika Çikolatası</span>
+                                    <span class="tag-chip">Yoğun Kıvam</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="hot-beverages">
+                                <div class="product-badges">
+                                    <span class="product-badge">Sıcak İçecek</span>
+                                    <span class="product-temp-tag">Sıcak</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">White Hot Chocolate</h3>
+                                    <p class="product-desc">İpeksi dokulu kakao yağı ve kaliteli beyaz çikolatayla
+                                        hazırlanan
+                                        kremamsı sıcak beyaz çikolata.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Beyaz Çikolata</span>
+                                    <span class="tag-chip">Kremamsı</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="hot-beverages">
+                                <div class="product-badges">
+                                    <span class="product-badge">Sıcak İçecek</span>
+                                    <span class="product-temp-tag">Sıcak</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Chai Tea Latte</h3>
+                                    <p class="product-desc">Kakule, tarçın, zencefil, karanfil ve siyah çay özütünden
+                                        oluşan
+                                        aromatik harmanın buhar sütüyle buluşması.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Chai Baharatları</span>
+                                    <span class="tag-chip">Siyah Çay Özü</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="hot-beverages">
+                                <div class="product-badges">
+                                    <span class="product-badge">Sıcak İçecek</span>
+                                    <span class="product-temp-tag">Sıcak</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Citrus Cocoa Blast</h3>
+                                    <p class="product-desc">Taze ferah mandalina aroması ile zengin sıcak çikolatanın
+                                        şaşırtıcı
+                                        ve enfes kış buluşması.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Mandalina</span>
+                                    <span class="tag-chip">Sıcak Çikolata</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="hot-beverages">
+                                <div class="product-badges">
+                                    <span class="product-badge">Sıcak İçecek</span>
+                                    <span class="product-temp-tag">Sıcak</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Strawberry Cocoa Blast</h3>
+                                    <p class="product-desc">Doğal çilek püresi ve yoğun eritilmiş çikolatanın buhar
+                                        sütüyle
+                                        hazırlanan tatlı lezzet patlaması.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Çilek Püresi</span>
+                                    <span class="tag-chip">Çikolata</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="hot-beverages">
+                                <div class="product-badges">
+                                    <span class="product-badge">Sıcak İçecek</span>
+                                    <span class="product-temp-tag">Sıcak</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Hazelnut Cocoa Blast</h3>
+                                    <p class="product-desc">Kavrulmuş fındık ezmesi aroması ve sıcak çikolatanın
+                                        fırından yeni
+                                        çıkmış lezzetteki yoğunluğu.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Kavrulmuş Fındık</span>
+                                    <span class="tag-chip">Sıcak Çikolata</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="hot-beverages">
+                                <div class="product-badges">
+                                    <span class="product-badge">Sıcak İçecek</span>
+                                    <span class="product-temp-tag">Sıcak</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Salep</h3>
+                                    <p class="product-desc">Hakiki dağ salebi kökünden süt ile ağır ağır pişirilen, bol
+                                        tarçın
+                                        serpiştirilmiş geleneksel kış klasiği.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Hakiki Dağ Salebi</span>
+                                    <span class="tag-chip">Bol Tarçın</span>
+                                </div>
+                            </div>
+
+                            <!-- ==========================================================
+                         4. COLD BEVERAGES
+                         ========================================================== -->
+
+                            <div class="product-card reveal-up" data-category="cold-beverages">
+                                <div class="product-badges">
+                                    <span class="product-badge">Soğuk İçecek</span>
+                                    <span class="product-temp-tag">Buzlu</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Frappe</h3>
+                                    <p class="product-desc">Kırık kristal buzlar ve özel kahve harmanının mikserde bol
+                                        köpüklü
+                                        kıvama gelene kadar çalkalandığı buzlu klasik.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Kırık Kristal Buz</span>
+                                    <span class="tag-chip">Bol Köpüklü</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="cold-beverages">
+                                <div class="product-badges">
+                                    <span class="product-badge">Soğuk İçecek</span>
+                                    <span class="product-temp-tag">Özel Sunum</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Affogato</h3>
+                                    <p class="product-desc">Bir top vanilyalı dondurma üzerine masanızda taze dökülen
+                                        sıcak
+                                        double shot espressonun nefis kontrastı.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Double Espresso</span>
+                                    <span class="tag-chip">Vanilyalı Dondurma</span>
+                                </div>
+                            </div>
+
+                            <!-- ==========================================================
+                         5. ICED ESPRESSO BASED SPECIALS
+                         ========================================================== -->
+
+                            <div class="product-card reveal-up" data-category="iced-specials">
+                                <div class="product-badges">
+                                    <span class="product-badge signature-badge">Buzlu Özel</span>
+                                    <span class="product-temp-tag">Soğuk</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Banana Cream Latte</h3>
+                                    <p class="product-desc">Doğal muz kreması, soğuk süt, kristal buzlar ve üzerine
+                                        dökülen taze
+                                        çift shot espressonun ferahlatıcı uyumu.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Muz Kreması</span>
+                                    <span class="tag-chip">Buzlu Espresso</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="iced-specials">
+                                <div class="product-badges">
+                                    <span class="product-badge signature-badge">Buzlu Özel</span>
+                                    <span class="product-temp-tag">Soğuk</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Chocolate Frappuccino</h3>
+                                    <p class="product-desc">Zengin Belçika çikolatası sosu, soğuk süt, buz ve taze kahve
+                                        özütünün mikserde pürüzsüzce harmanlandığı buzlu içecek.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Çikolata Sosu</span>
+                                    <span class="tag-chip">Buzlu Frappuccino</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="iced-specials">
+                                <div class="product-badges">
+                                    <span class="product-badge signature-badge">Buzlu Özel</span>
+                                    <span class="product-temp-tag">Soğuk</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Vanilla Frappuccino</h3>
+                                    <p class="product-desc">Hakiki vanilya özütü, kremsi süt, kristal buz ve espressonun
+                                        ferahlatıcı buzlu frappuccino kıvamı.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Vanilya Özütü</span>
+                                    <span class="tag-chip">Buzlu Frappuccino</span>
+                                </div>
+                            </div>
+
+                            <!-- ==========================================================
+                         6. BREW BAR
+                         ========================================================== -->
+
+                            <div class="product-card reveal-up" data-category="brew-bar">
+                                <div class="product-badges">
+                                    <span class="product-badge">Brew Bar</span>
+                                    <span class="product-temp-tag">Sıcak</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Filter Coffee</h3>
+                                    <p class="product-desc">Günün seçilmiş nitelikli yöresel çekirdeklerinden taze
+                                        öğütülerek
+                                        demlenen berrak ve dengeli filtre kahve.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Nitelikli Çekirdek</span>
+                                    <span class="tag-chip">Taze Öğütüm</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="brew-bar">
+                                <div class="product-badges">
+                                    <span class="product-badge">Brew Bar</span>
+                                    <span class="product-temp-tag">Manuel Demleme </span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">V60</h3>
+                                    <p class="product-desc">V60 pour over tekniğiyle tek kökenli (Single Origin)
+                                        çekirdeklerin
+                                        meyvemsi ve çiçeksi notalarını ortaya çıkaran manuel demleme.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Pour Over</span>
+                                    <span class="tag-chip">Single Origin</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="brew-bar">
+                                <div class="product-badges">
+                                    <span class="product-badge">Brew Bar</span>
+                                    <span class="product-temp-tag">Manuel Demleme</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Chemex</h3>
+                                    <p class="product-desc">Kalın özel filtresi sayesinde kahvenin en berrak, tortusuz
+                                        ve saf
+                                        aromatik gövdesini sunan zanaatkar manuel demleme.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Zanaatkar Demleme</span>
+                                    <span class="tag-chip">Berrak Gövde</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="brew-bar">
+                                <div class="product-badges">
+                                    <span class="product-badge">Brew Bar</span>
+                                    <span class="product-temp-tag">Soğuk</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Cold Brew</h3>
+                                    <p class="product-desc">Özel harman çekirdeklerin 18 saat boyunca damla damla soğuk
+                                        suyla
+                                        demlendiği düşük asiditeli pürüzsüz buzlu kahve.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">18 Saat Demleme</span>
+                                    <span class="tag-chip">Düşük Asidite</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="brew-bar">
+                                <div class="product-badges">
+                                    <span class="product-badge">Brew Bar</span>
+                                    <span class="product-temp-tag">Sert</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Dead Eye</h3>
+                                    <p class="product-desc">Taze demlenmiş zengin filtre kahve içerisine eklenen üç shot
+                                        espresso ile ekstra yüksek kafeinli sert kahve.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Filtre + 3 Shot</span>
+                                    <span class="tag-chip">Ekstra Sert</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="brew-bar">
+                                <div class="product-badges">
+                                    <span class="product-badge">Brew Bar</span>
+                                    <span class="product-temp-tag">Klasik</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Turkish Coffee</h3>
+                                    <p class="product-desc">Taze çekilmiş geleneksel kahve çekirdeklerinden ağır ağır
+                                        bakır
+                                        cezvede pişirilen, yanında lokumuyla sunulan klasik.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Taze</span>
+                                    <span class="tag-chip">Geleneksel Lokum</span>
+                                </div>
+                            </div>
+
+                            <!-- ==========================================================
+                         7. MILKSHAKES
+                         ========================================================== -->
+
+                            <div class="product-card reveal-up" data-category="milkshakes">
+                                <div class="product-badges">
+                                    <span class="product-badge">Milkshake</span>
+                                    <span class="product-temp-tag">Buz Gibi</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Strawberry Blast</h3>
+                                    <p class="product-desc">Doğal yerli çilekler, eritilmiş çikolata sosu ve vanilyalı
+                                        dondurmanın yoğun kıvamlı nefis milkshake'i.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Çilek & Çikolata</span>
+                                    <span class="tag-chip">Yoğun Kıvam</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="milkshakes">
+                                <div class="product-badges">
+                                    <span class="product-badge">Milkshake</span>
+                                    <span class="product-temp-tag">Buz Gibi</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Tangy Blast</h3>
+                                    <p class="product-desc">Taze mandalina notaları, kaliteli çikolata kreması ve soğuk
+                                        sütün
+                                        ferahlatıcı lezzet patlaması.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Çikolata & Mandalina</span>
+                                    <span class="tag-chip">Nostaljik</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="milkshakes">
+                                <div class="product-badges">
+                                    <span class="product-badge">Milkshake</span>
+                                    <span class="product-temp-tag">Buz Gibi</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Chocolate</h3>
+                                    <p class="product-desc">Hakiki çikolatalı dondurma, yoğun kakao sosu ve soğuk süt
+                                        ile
+                                        hazırlanan klasik çikolatalı milkshake.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Hakiki Çikolata</span>
+                                    <span class="tag-chip">Dondurmalı</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="milkshakes">
+                                <div class="product-badges">
+                                    <span class="product-badge">Milkshake</span>
+                                    <span class="product-temp-tag">Buz Gibi</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Strawberry</h3>
+                                    <p class="product-desc">Taze ezilmiş çilek püresi, kremsi süt ve dondurmanın
+                                        çocukluğunuzu
+                                        hatırlatan pembe klasiği.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Taze Çilek Püresi</span>
+                                    <span class="tag-chip">Klasik</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="milkshakes">
+                                <div class="product-badges">
+                                    <span class="product-badge">Milkshake</span>
+                                    <span class="product-temp-tag">Buz Gibi</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Vanilla</h3>
+                                    <p class="product-desc">Doğal Madagaskar vanilyası özütü, soğuk süt ve birinci sınıf
+                                        vanilyalı dondurmanın ipeksi milkshake'i.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Madagaskar Vanilya</span>
+                                    <span class="tag-chip">İpeksi Kıvam</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="milkshakes">
+                                <div class="product-badges">
+                                    <span class="product-badge">Milkshake</span>
+                                    <span class="product-temp-tag">Buz Gibi</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Banana Cream Shake</h3>
+                                    <p class="product-desc">Taze muz dilimleri, doğal vanilya özü ve kremsi dondurmanın
+                                        pürüzsüz
+                                        yoğun milkshake yorumu.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Taze Muz</span>
+                                    <span class="tag-chip">Vanilya Özü</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="milkshakes">
+                                <div class="product-badges">
+                                    <span class="product-badge">Milkshake</span>
+                                    <span class="product-temp-tag">Buz Gibi</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Golden Cream Shake</h3>
+                                    <p class="product-desc">Karamelize altın karamel sosu, vanilya özütü ve soğuk sütün
+                                        zengin
+                                        tatlı lezzet dengesi.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Altın Karamel</span>
+                                    <span class="tag-chip">Vanilya</span>
+                                </div>
+                            </div>
+
+                            <!-- ==========================================================
+                         8. BAB'S SPECIALS MOCKTAILS
+                         ========================================================== -->
+
+                            <div class="product-card reveal-up" data-category="mocktails">
+                                <div class="product-badges">
+                                    <span class="product-badge signature-badge">Bab's Mocktail</span>
+                                    <span class="product-temp-tag">Ferahlatıcı</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Raspberry Breeze</h3>
+                                    <p class="product-desc">Taze frambuaz püresi, yumuşatılmış narenciye limon özü ve
+                                        soğuk
+                                        maden suyunun mayhoş ferahlığı.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Taze Frambuaz</span>
+                                    <span class="tag-chip">Yumuşatılmış Limon</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="mocktails">
+                                <div class="product-badges">
+                                    <span class="product-badge signature-badge">Bab's Mocktail</span>
+                                    <span class="product-temp-tag">Ferahlatıcı</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Strawberry Breeze</h3>
+                                    <p class="product-desc">Taze sıkılmış limon suyu, yerli çilek püresi ve bol kırık
+                                        buzla
+                                        hazırlanan serinletici ferah içecek.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Yerli Çilek</span>
+                                    <span class="tag-chip">Limon Özü</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="mocktails">
+                                <div class="product-badges">
+                                    <span class="product-badge signature-badge">Bab's Mocktail</span>
+                                    <span class="product-temp-tag">Ferahlatıcı</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Hibiscus Breeze</h3>
+                                    <p class="product-desc">Demlenmiş yakut kırmızısı hibiskus özü ve yumuşatılmış limon
+                                        suyunun
+                                        antioksidan deposu buzlu harmanı.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Yakut Hibiskus</span>
+                                    <span class="tag-chip">Yumuşatılmış Limon</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="mocktails">
+                                <div class="product-badges">
+                                    <span class="product-badge signature-badge">Bab's Mocktail</span>
+                                    <span class="product-temp-tag">Ferahlatıcı</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Lime Breeze</h3>
+                                    <p class="product-desc">Taze sıkılmış ekşi-tatlı misket limonu (lime) özü, nane ve
+                                        kırık
+                                        buzla hazırlanan ferahlatıcı soğuk içecek.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Misket Limonu (Lime)</span>
+                                    <span class="tag-chip">Taze Nane</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="mocktails">
+                                <div class="product-badges">
+                                    <span class="product-badge signature-badge">Bab's Mocktail</span>
+                                    <span class="product-temp-tag">Ferahlatıcı</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Apple Breeze</h3>
+                                    <p class="product-desc">Kıtır yeşil elma suyu, yumuşatılmış limon özütü ve soğuk
+                                        mineralli
+                                        suyun canlandırıcı serinliği.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Yeşil Elma</span>
+                                    <span class="tag-chip">Limon Özü</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="mocktails">
+                                <div class="product-badges">
+                                    <span class="product-badge signature-badge">Bab's Mocktail</span>
+                                    <span class="product-temp-tag">Ferahlatıcı</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Spicy Banana Blaze</h3>
+                                    <p class="product-desc">Egzotik baharatlı mango özü, taze muz aroması ve soğuk
+                                        içeceğin
+                                        şaşırtıcı lezzet harmonisi.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Baharatlı Mango</span>
+                                    <span class="tag-chip">Muz Aroması</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="mocktails">
+                                <div class="product-badges">
+                                    <span class="product-badge signature-badge">Bab's Mocktail</span>
+                                    <span class="product-temp-tag">Ferahlatıcı</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Spicy Mango Blaze</h3>
+                                    <p class="product-desc">Hafif baharatlı tropikal mango püresi, taze frambuaz
+                                        taneleri ve
+                                        buzun egzotik soğuk dansı.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Baharatlı Mango</span>
+                                    <span class="tag-chip">Taze Frambuaz</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="mocktails">
+                                <div class="product-badges">
+                                    <span class="product-badge signature-badge">Bab's Mocktail</span>
+                                    <span class="product-temp-tag">Ferahlatıcı</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Japanese Dream</h3>
+                                    <p class="product-desc">Uzak Doğu'nun nadide yuzu meyvesi narenciye aroması, taze
+                                        frambuaz
+                                        özü ve buz gibi mineralli ferahlık.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Yuzu Meyvesi</span>
+                                    <span class="tag-chip">Frambuaz</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="mocktails">
+                                <div class="product-badges">
+                                    <span class="product-badge signature-badge">Bab's Mocktail</span>
+                                    <span class="product-temp-tag">Ferahlatıcı</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Hawaii Dream</h3>
+                                    <p class="product-desc">Güneşli tropikal yuzu meyvesi, tatlı mango nektarı ve soğuk
+                                        minerallerin ferahlatıcı ada esintisi.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Yuzu Meyvesi</span>
+                                    <span class="tag-chip">Tropikal Mango</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="mocktails">
+                                <div class="product-badges">
+                                    <span class="product-badge signature-badge">Bab's Mocktail</span>
+                                    <span class="product-temp-tag">Ferahlatıcı</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Chill Melon Fizz</h3>
+                                    <p class="product-desc">Taze kavun aroması, taze nane yaprakları ve gazlı soğuk
+                                        maden
+                                        suyunun buz gibi ferahlatıcı yaz patlaması.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Taze Kavun</span>
+                                    <span class="tag-chip">Gazlı Fizz</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="mocktails">
+                                <div class="product-badges">
+                                    <span class="product-badge signature-badge">Bab's Mocktail</span>
+                                    <span class="product-temp-tag">Ferahlatıcı</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Blushberry</h3>
+                                    <p class="product-desc">Yaban mersini taneleri, sulu Akdeniz şeftalisi özü ve kırık
+                                        buzla
+                                        hazırlanan büyüleyici renkli soğuk içecek.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Yaban Mersini</span>
+                                    <span class="tag-chip">Akdeniz Şeftalisi</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="mocktails">
+                                <div class="product-badges">
+                                    <span class="product-badge signature-badge">Bab's Mocktail</span>
+                                    <span class="product-temp-tag">Ferahlatıcı</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Passionate</h3>
+                                    <p class="product-desc">Tropikal çarkıfelek meyvesi (passion fruit) çekirdekleri ve
+                                        yumuşatılmış limon özünün ekşi-tatlı enerjisi.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Çarkıfelek Meyvesi</span>
+                                    <span class="tag-chip">Limon Özü</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="mocktails">
+                                <div class="product-badges">
+                                    <span class="product-badge signature-badge">Bab's Mocktail</span>
+                                    <span class="product-temp-tag">Ferahlatıcı</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Tranquilo</h3>
+                                    <p class="product-desc">Narin mandalina çiçeği notaları, beyaz çay demlemesi ve
+                                        soğuk
+                                        mineralli suyun sakinleştirici lezzeti.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Mandalina</span>
+                                    <span class="tag-chip">Beyaz Çay</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="mocktails">
+                                <div class="product-badges">
+                                    <span class="product-badge signature-badge">Bab's Mocktail</span>
+                                    <span class="product-temp-tag">Ferahlatıcı</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Appledew</h3>
+                                    <p class="product-desc">Çıtır yeşil elma özü, taze ezilmiş nane yaprakları ve limon
+                                        suyunun
+                                        kristal buzlu ferah kombinasyonu.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Yeşil Elma & Nane</span>
+                                    <span class="tag-chip">Limon Suyu</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="mocktails">
+                                <div class="product-badges">
+                                    <span class="product-badge signature-badge">Bab's Mocktail</span>
+                                    <span class="product-temp-tag">Ferahlatıcı</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Magic</h3>
+                                    <p class="product-desc">Antioksidan zengini yaban mersini, hafif beyaz çay ve taze
+                                        limonun
+                                        büyüleyici lezzetteki soğuk mocktail'i.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Yaban Mersini</span>
+                                    <span class="tag-chip">Beyaz Çay & Limon</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="mocktails">
+                                <div class="product-badges">
+                                    <span class="product-badge signature-badge">Bab's Mocktail</span>
+                                    <span class="product-temp-tag">Ferahlatıcı</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Lychora</h3>
+                                    <p class="product-desc">Egzotik liçi (lychee) meyvesi, taze sıkılmış pembe greyfurt
+                                        özü ve
+                                        soğuk maden suyunun pırıl pırıl uyumu.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Liçi Meyvesi</span>
+                                    <span class="tag-chip">Pembe Greyfurt</span>
+                                </div>
+                            </div>
+
+                            <!-- ==========================================================
+                         9. FROZENS
+                         ========================================================== -->
+
+                            <div class="product-card reveal-up" data-category="frozens">
+                                <div class="product-badges">
+                                    <span class="product-badge">Frozen</span>
+                                    <span class="product-temp-tag">Buz Kristalleri</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Coco Mango Splash</h3>
+                                    <p class="product-desc">Egzotik Hindistan cevizi kreması, tatlı olgun mango püresi
+                                        ve
+                                        pürüzsüz kırılmış buzun tropikal frozen'ı.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Hindistan Cevizi</span>
+                                    <span class="tag-chip">Olgun Mango</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="frozens">
+                                <div class="product-badges">
+                                    <span class="product-badge">Frozen</span>
+                                    <span class="product-temp-tag">Buz Kristalleri</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Coco Pineapple Splash</h3>
+                                    <p class="product-desc">Kremamsı Hindistan cevizi, sulu taze ananas parçaları ve buz
+                                        kristallerinin serinletici plaj molası.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Hindistan Cevizi</span>
+                                    <span class="tag-chip">Sulu Ananas</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="frozens">
+                                <div class="product-badges">
+                                    <span class="product-badge">Frozen</span>
+                                    <span class="product-temp-tag">Buz Kristalleri</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Frosted Red Kiss</h3>
+                                    <p class="product-desc">Yaz mevsiminin sulu tatlı karpuzu ve ferahlatıcı nane
+                                        yapraklarının
+                                        buzla harmanlandığı frozen.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Tatlı Karpuz</span>
+                                    <span class="tag-chip">Ferah Nane</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="frozens">
+                                <div class="product-badges">
+                                    <span class="product-badge">Frozen</span>
+                                    <span class="product-temp-tag">Buz Kristalleri</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Strawberry Frozen</h3>
+                                    <p class="product-desc">Doğal tarla çileklerinin buzla mikserde ezilerek
+                                        hazırlandığı yoğun
+                                        meyveli ve ferahlatıcı klasik.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Tarla Çileği</span>
+                                    <span class="tag-chip">Yoğun Meyve</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="frozens">
+                                <div class="product-badges">
+                                    <span class="product-badge">Frozen</span>
+                                    <span class="product-temp-tag">Buz Kristalleri</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Mango Frozen</h3>
+                                    <p class="product-desc">Güneşte olgunlaşmış tropikal mangonun pürüzsüz buz
+                                        kristalleriyle
+                                        harmanlanan yoğun kıvamlı serinliği.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Tropikal Mango</span>
+                                    <span class="tag-chip">Pürüzsüz Buz</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="frozens">
+                                <div class="product-badges">
+                                    <span class="product-badge">Frozen</span>
+                                    <span class="product-temp-tag">Buz Kristalleri</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Redberries Frozen</h3>
+                                    <p class="product-desc">Böğürtlen, ahududu, yaban mersini ve frenk üzümü harmanının
+                                        mayhoş
+                                        ve buz gibi kırmızı frozen hali.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Kırmızı Meyveler</span>
+                                    <span class="tag-chip">Mayhoş & Ferah</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="frozens">
+                                <div class="product-badges">
+                                    <span class="product-badge">Frozen</span>
+                                    <span class="product-temp-tag">Buz Kristalleri</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Tangerine Frozen</h3>
+                                    <p class="product-desc">Yerli sulu mandalinaların narenciye enerjisini buz
+                                        kristalleriyle
+                                        bardağınıza taşıyan frozen.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Yerli Mandalina</span>
+                                    <span class="tag-chip">Narenciye</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="frozens">
+                                <div class="product-badges">
+                                    <span class="product-badge">Frozen</span>
+                                    <span class="product-temp-tag">Buz Kristalleri</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Yuzu Frozen</h3>
+                                    <p class="product-desc">Özel Japon yuzu meyvesinin aromatik narenciye püresiyle
+                                        hazırlanan
+                                        eşsiz ve elit bir frozen lezzeti.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Japon Yuzu</span>
+                                    <span class="tag-chip">Aromatik Püre</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="frozens">
+                                <div class="product-badges">
+                                    <span class="product-badge">Frozen</span>
+                                    <span class="product-temp-tag">Buz Kristalleri</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Pineapple Frozen</h3>
+                                    <p class="product-desc">Tropikal taze ananas meyvesinin doğal tatlılığı ve buzun
+                                        ferahlatıcı
+                                        yaz buluşması.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Taze Ananas</span>
+                                    <span class="tag-chip">Tropikal Ferahlık</span>
+                                </div>
+                            </div>
+
+                            <!-- ==========================================================
+                         10. REFRESHERS
+                         ========================================================== -->
+
+                            <div class="product-card reveal-up" data-category="refreshers">
+                                <div class="product-badges">
+                                    <span class="product-badge">Refresher</span>
+                                    <span class="product-temp-tag">Buzlu & Ferah</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Cool Lime</h3>
+                                    <p class="product-desc">Soğuk demlenmiş yeşil kahve çekirdeği çayı, taze misket
+                                        limonu
+                                        (lime) dilimleri ve nane yaprakları.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Yeşil Kahve Çayı</span>
+                                    <span class="tag-chip">Lime & Nane</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="refreshers">
+                                <div class="product-badges">
+                                    <span class="product-badge">Refresher</span>
+                                    <span class="product-temp-tag">Buzlu & Ferah</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Berry Hibiscus</h3>
+                                    <p class="product-desc">Yakut kırmızısı soğuk demlenmiş hibiskus çayı ve taze orman
+                                        meyvelerinin ferahlatıcı buzlu birlikteliği.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Soğuk Hibiskus</span>
+                                    <span class="tag-chip">Orman Meyveleri</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="refreshers">
+                                <div class="product-badges">
+                                    <span class="product-badge">Refresher</span>
+                                    <span class="product-temp-tag">Buzlu & Ferah</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Jelly Fizz</h3>
+                                    <p class="product-desc">Doğal hibiskus çayı, kıtır yeşil elma aroması ve gazlı maden
+                                        suyunun
+                                        baloncuklu lezzeti.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Hibiskus & Yeşil Elma</span>
+                                    <span class="tag-chip">Baloncuklu Fizz</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="refreshers">
+                                <div class="product-badges">
+                                    <span class="product-badge">Refresher</span>
+                                    <span class="product-temp-tag">Buzlu & Ferah</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Mango Fizz</h3>
+                                    <p class="product-desc">Tropikal mango nektarı, taze limon suyu ve maden suyunun
+                                        ferahlatıcı
+                                        kabarcıklı yaz içeceği.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Tropikal Mango</span>
+                                    <span class="tag-chip">Limon & Soda</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="refreshers">
+                                <div class="product-badges">
+                                    <span class="product-badge">Refresher</span>
+                                    <span class="product-temp-tag">Buzlu & Ferah</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Greypassion Fizz</h3>
+                                    <p class="product-desc">Pembe greyfurt narenciyesi, frambuaz aroması ve soğuk maden
+                                        suyunun
+                                        enerjik ekşi-tatlı fizz'i.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Greyfurt & Frambuaz</span>
+                                    <span class="tag-chip">Enerjik Fizz</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="refreshers">
+                                <div class="product-badges">
+                                    <span class="product-badge">Refresher</span>
+                                    <span class="product-temp-tag">Buzlu & Ferah</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Churchill</h3>
+                                    <p class="product-desc">Taze sıkılmış limon suyu, kaya tuzu ve buzlu mineralli maden
+                                        suyunun
+                                        efsanevi Türk ferahlığı.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Taze Limon</span>
+                                    <span class="tag-chip">Kaya Tuzu & Soda</span>
+                                </div>
+                            </div>
+
+                            <!-- ==========================================================
+                         11. MATCHA BAR
+                         ========================================================== -->
+
+                            <div class="product-card reveal-up" data-category="matcha-bar">
+                                <div class="product-badges">
+                                    <span class="product-badge">Matcha Bar</span>
+                                    <span class="product-temp-tag">Saf Matcha</span>
+
+
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Matcha Latte</h3>
+                                    <p class="product-desc">Saf Japon matcha tozu ve buharla kadifemsi kıvama
+                                        getirilmiş sütün geleneksel lezzeti.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip"> Matcha</span>
+                                    <span class="tag-chip">Kadife Süt</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="matcha-bar">
+                                <div class="product-badges">
+                                    <span class="product-badge">Matcha Bar</span>
+                                    <span class="product-temp-tag">Katmanlı</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Strawberry Matcha</h3>
+                                    <p class="product-desc">Doğal ezilmiş çilek püresi tabanı, soğuk süt ve üzerine
+                                        dökülen
+                                        zümrüt yeşili matcha.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Çilek Püresi</span>
+                                    <span class="tag-chip">Katmanlı Matcha</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="matcha-bar">
+                                <div class="product-badges">
+                                    <span class="product-badge">Matcha Bar</span>
+                                    <span class="product-temp-tag">Tropikal</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Coconut Matcha</h3>
+                                    <p class="product-desc">Tropikal Hindistan cevizi aroması, soğuk süt ve taze
+                                        çırpılmış
+                                        organik matchanın ferahlatıcı uyumu.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Hindistan Cevizi</span>
+                                    <span class="tag-chip"> Matcha</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="matcha-bar">
+                                <div class="product-badges">
+                                    <span class="product-badge">Matcha Bar</span>
+                                    <span class="product-temp-tag">Bitkisel</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Matcha Oat Latte</h3>
+                                    <p class="product-desc">Kremsi yulaf sütü ve birinci kalite matcha tozunun
+                                        pürüzsüz ve sağlıklı bitkisel buluşması.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Kremsi Yulaf Sütü</span>
+                                    <span class="tag-chip">Bitkisel & Sağlıklı</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="matcha-bar">
+                                <div class="product-badges">
+                                    <span class="product-badge">Matcha Bar</span>
+                                    <span class="product-temp-tag">Tatlı & Ferah</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Banana Split Matcha</h3>
+                                    <p class="product-desc">Tatlı muz püresi, soğuk süt ve zengin yeşil matcha çayının
+                                        eğlenceli
+                                        ve leziz yorumu.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Tatlı Muz</span>
+                                    <span class="tag-chip">Zengin Matcha</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="matcha-bar">
+                                <div class="product-badges">
+                                    <span class="product-badge">Matcha Bar</span>
+                                    <span class="product-temp-tag">Antioksidan</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Redberries Matcha</h3>
+                                    <p class="product-desc">Antioksidan zengini kırmızı orman meyveleri püresi ve
+                                        matchanın katmanlı görsel şöleni.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Kırmızı Meyveler</span>
+                                    <span class="tag-chip">Antioksidan</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="matcha-bar">
+                                <div class="product-badges">
+                                    <span class="product-badge">Matcha Bar</span>
+                                    <span class="product-temp-tag">Tropikal</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Mango Matcha</h3>
+                                    <p class="product-desc">Güneşte olgunlaşmış egzotik mango püresi, soğuk süt ve taze
+                                        çırpılmış matchanın tropikal buluşması.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Egzotik Mango</span>
+                                    <span class="tag-chip">Tropikal Matcha</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="matcha-bar">
+                                <div class="product-badges">
+                                    <span class="product-badge">Matcha Bar</span>
+
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Blueberry Matcha</h3>
+                                    <p class="product-desc">Taze yaban mersini özütü, soğuk süt ve Japon matchasının
+                                        kadifemsi
+                                        dengesi.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Taze Yaban Mersini</span>
+
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="matcha-bar">
+                                <div class="product-badges">
+                                    <span class="product-badge">Matcha Bar</span>
+                                    <span class="product-temp-tag">Sıcak / Soğuk</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Vanilla Matcha</h3>
+                                    <p class="product-desc">Hakiki Madagaskar vanilya özütüyle tatlandırılmış sıcak veya
+                                        buzlu
+                                        kadife dokulu matcha latte.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Madagaskar Vanilya</span>
+                                    <span class="tag-chip">İpeksi Kıvam</span>
+                                </div>
+                            </div>
+
+                            <div class="product-card reveal-up" data-category="matcha-bar">
+                                <div class="product-badges">
+                                    <span class="product-badge">Matcha Bar</span>
+                                    <span class="product-temp-tag">Ekşi-Tatlı</span>
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Passionfruit Matcha</h3>
+                                    <p class="product-desc">Egzotik çarkıfelek püresi ve
+                                        matchanın ekşi-tatlı enerjisi.</p>
+                                </div>
+                                <div class="product-tags">
+                                    <span class="tag-chip">Çarkıfelek Püresi</span>
+                                    <span class="tag-chip">Ekşi-Tatlı</span>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <!-- Empty State Container (Arama sonucu boş olduğunda) -->
+                        <div class="menu-empty-state" id="menuEmptyState" style="display: none;">
+                            <div class="empty-icon-wrap">
+                                <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="11" cy="11" r="8"></circle>
+                                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                                </svg>
+                            </div>
+                            <h3 class="empty-title">Aramanıza Uygun İçecek Bulunamadı</h3>
+                            <p class="empty-desc">Farklı bir arama terimi deneyebilir veya kategorilerden tüm menümüzü
+                                inceleyebilirsiniz.</p>
+                            <button type="button" class="btn btn-secondary" id="resetSearchBtn">
+                                <span>Tüm Menüyü Göster</span>
+                            </button>
+                        </div>
+
+                        <!-- Footer Menu Note -->
+                        <div class="menu-footer-note reveal-up">
+                            <p class="menu-note">
+                                ✨ <em>Tüm içeceklerimiz Bab's Coffee baristaları tarafından taze çekilmiş çekirdeklerle
+                                    bardağınıza özel hazırlanır.</em>
+                            </p>
+                            <div class="menu-bottom-close-wrapper">
+                                <button type="button" id="menuBottomCloseBtn"
+                                    class="btn btn-secondary menu-bottom-close-btn" aria-label="Menüyü Gizle">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                        <polyline points="18 15 12 9 6 15"></polyline>
+                                    </svg>
+                                    <span>Menüyü Gizle</span>
+                                </button>
+                            </div>
+                        </div>
+
+                    </div><!-- /.menu-collapsible-inner -->
+                </div><!-- /.menu-collapsible-wrapper -->
+            </div>
+        </section>
+
+        <!-- Photo Gallery Section -->
+        <section class="gallery-section section-padding" id="gallery">
+            <div class="container">
+                <div class="section-header text-center reveal-up">
+                    <span class="section-tag">ATMOSFER & KARELER</span>
+                    <h2 class="section-title">Bab's Coffee Galerisi</h2>
+                    <p class="section-description">
+                        Mekânımızdan, demlenen kahvelerimizden ve samimi anlarımızdan küçük birer kare.
+                    </p>
+                </div>
+
+                <div class="gallery-grid">
+                    <div class="gallery-item item-large reveal-up"
+                        data-caption="Bab's Coffee Sıcak İç Mekânı & Atmosferi">
+                        <img src="assets/images/bab.jpg" alt="Bab's Coffee İç Mekan ve Giriş" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <span class="gallery-cat">Mekân & Atmosfer</span>
+                                <h4>Sıcak İç Mekân & Giriş</h4>
+                            </div>
+                            <button class="btn-zoom" aria-label="Büyüt">🔍</button>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item reveal-up" data-caption="Eşsiz Espresso Lezzeti">
+                        <img src="assets/images/about.jpeg" alt="Kahve Demleme" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <span class="gallery-cat">Kahve Sanatı</span>
+                                <h4>Pürüzsüz Kalibre Kahve </h4>
+                            </div>
+                            <button class="btn-zoom" aria-label="Büyüt">🔍</button>
+                        </div>
+                    </div>
+                    <div class="gallery-item reveal-up" data-caption="Günlük tatlı ve Türk kahvesi">
+                        <img src="assets/images/tatlikahve.jpg" alt="Tatlı ve kahve" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <span class="gallery-cat">Hoş lezzet</span>
+                                <h4>Kahve ve Tatlı uyumu </h4>
+                            </div>
+                            <button class="btn-zoom" aria-label="Büyüt">🔍</button>
+                        </div>
+                    </div>
+                    <div class="gallery-item reveal-up" data-caption="Taze Sıkım Portakal suyu">
+                        <img src="assets/images/portakalsuyu.jpg" alt="Sandviç ve Portakal suyu" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <span class="gallery-cat">Harika Başlangıç</span>
+                                <h4>Sabahın Eşlikçileri </h4>
+                            </div>
+                            <button class="btn-zoom" aria-label="Büyüt">🔍</button>
+                        </div>
+                    </div>
+                    <div class="gallery-item reveal-up" data-caption="Özenle Hazırlanmış Kadifemsi Latte Art">
+                        <img src="assets/images/latteart.jpeg" alt="Latte Art" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <span class="gallery-cat">Espresso</span>
+                                <h4>Kadifemsi Latte Art</h4>
+                            </div>
+                            <button class="btn-zoom" aria-label="Büyüt">🔍</button>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item reveal-up" data-caption="Özel Reçeteyle Hazırlanan Soğuk İçecekler">
+                        <img src="assets/images/coollime.jpeg" alt="Soğuk İçecekler" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <span class="gallery-cat">Soğuk İçecekler</span>
+                                <h4>Ferahlatıcı Lezzetler </h4>
+                            </div>
+                            <button class="btn-zoom" aria-label="Büyüt">🔍</button>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item reveal-up" data-caption="Günlük Çıtır Çıtır Çıkan Çikolatalı İkramlar">
+                        <img src="assets/images/pastry.jpeg" alt="Taze Fırın İkramları" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <span class="gallery-cat">Fırından</span>
+                                <h4>Taze Fırın & Sıcak Latte</h4>
+                            </div>
+                            <button class="btn-zoom" aria-label="Büyüt">🔍</button>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item reveal-up" data-caption="Bab's Coffee Özel Ekipman & Termos Seçkisi">
+                        <img src="assets/images/termos.jpeg" alt="Bab's Coffee Termos" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <span class="gallery-cat">Ürün Detayları</span>
+                                <h4>Özel Bab's Ekipmanları</h4>
+                            </div>
+                            <button class="btn-zoom" aria-label="Büyüt">🔍</button>
+                        </div>
+                    </div>
+                    <div class="gallery-item reveal-up" data-caption="Lotus Biscoff">
+                        <img src="assets/images/lotus.jpg" alt="Tatlı Molası" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <span class="gallery-cat">Lotus Biscoff</span>
+                                <h4>Tatlı Şöleni</h4>
+                            </div>
+                            <button class="btn-zoom" aria-label="Büyüt">🔍</button>
+                        </div>
+                    </div>
+                    <div class="gallery-item reveal-up" data-caption="Özel Matcha Latte Seçkimiz">
+                        <img src="assets/images/smatcha.jpg" alt="Matcha Latte" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <span class="gallery-cat">Matcha Bar</span>
+                                <h4>Iced Matcha Latte</h4>
+                            </div>
+                            <button class="btn-zoom" aria-label="Büyüt">🔍</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Atmosphere Quote Section -->
+        <section class="atmosphere-banner">
+            <div class="atmosphere-bg">
+                <img src="assets/images/atmosfer.jpg" alt="Bab's ile Huzurlu Ortam">
+                <div class="banner-overlay"></div>
+            </div>
+
+            <div class="container atmosphere-content reveal-up">
+                <span class="quote-mark">“</span>
+                <h2 class="quote-text">Bir kahve için uğra, biraz daha uzun kal.</h2>
+                <p class="quote-sub">
+                    Bab's sadece kahve içip geçtiğiniz bir yer değil; zamanı biraz yavaşlattığınız, dostlarınızla sohbet
+                    ettiğiniz ve kendinizi evinizde hissettiğiniz bir mahalle durağı.
+                </p>
+                <div class="banner-actions">
+                    <a href="https://www.instagram.com/babscoffee.co/" target="_blank" rel="noopener noreferrer"
+                        class="btn btn-light">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                        </svg>
+                        <span>Instagram'da Anlarımızı Gör</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Location & Contact Section -->
+        <section class="location-section section-padding" id="location">
+            <div class="container">
+                <div class="location-grid">
+                    <div class="location-info reveal-left">
+                        <span class="section-tag">ZİYARET EDİN</span>
+                        <h2 class="section-title">Şubelerimiz</h2>
+
+                        <div class="branches-container">
+                            <!-- Branch 1: Bulvar Şubesi -->
+                            <div class="branch-card">
+                                <div class="branch-header">
+                                    <h3>Bulvar Şubesi</h3>
+                                </div>
+                                <div class="branch-body">
+                                    <p>📍 <strong>Adres:</strong> Kurtuluş, Adnan Menderes Blv. No:94/C, 09020
+                                        Efeler/Aydın</p>
+                                    <p>📞 <strong>Telefon:</strong> <a href="tel:+905076273938">+90 (507) 627 39 38</a>
+                                    </p>
+                                    <p>🕒 <strong>Çalışma Saatleri:</strong> Hafta İçi & Hafta Sonu: <strong>07.15 -
+                                            01.15</strong></p>
+                                </div>
+                                <div class="branch-footer">
+                                    <a href="https://maps.app.goo.gl/hsED7KrqcFPsirQB7" target="_blank"
+                                        rel="noopener noreferrer" class="btn-branch-directions">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2">
+                                            <polygon points="3 11 22 2 13 21 11 13 3 11" />
+                                        </svg>
+                                        <span>Bulvar Şubesi Yol Tarifi</span>
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- Branch 2: Girne Şubesi -->
+                            <div class="branch-card">
+                                <div class="branch-header">
+                                    <h3>Girne Şubesi</h3>
+                                </div>
+                                <div class="branch-body">
+                                    <p>📍 <strong>Adres:</strong> Girne, Girne Blv. No: 44 A, 09100 Efeler/Aydın</p>
+                                    <p>📞 <strong>Telefon:</strong> <a href="tel:+905317108978">+90 (531) 710 89 78</a>
+                                    </p>
+                                    <p>🕒 <strong>Çalışma Saatleri:</strong> Hafta İçi & Hafta Sonu: <strong>07.15 -
+                                            01.15</strong></p>
+                                </div>
+                                <div class="branch-footer">
+                                    <a href="https://maps.app.goo.gl/3RMnhg5FUuKunaEn6" target="_blank"
+                                        rel="noopener noreferrer" class="btn-branch-directions">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2">
+                                            <polygon points="3 11 22 2 13 21 11 13 3 11" />
+                                        </svg>
+                                        <span>Girne Şubesi Yol Tarifi</span>
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- Branch 3: Polatlar Şubesi -->
+                            <div class="branch-card">
+                                <div class="branch-header">
+                                    <h3>Polatlar Şubesi</h3>
+                                </div>
+                                <div class="branch-body">
+                                    <p>📍 <strong>Adres:</strong> İzmir Blv. No:62 , Aydın</p>
+                                    <p>🕒 <strong>Çalışma Saatleri:</strong> Hafta İçi & Hafta Sonu:
+                                        <strong>7/24</strong>
+                                    </p>
+                                </div>
+                                <div class="branch-footer">
+                                    <a href="https://maps.app.goo.gl/Ln4d1XnjXEbsjtKo7" target="_blank"
+                                        rel="noopener noreferrer" class="btn-branch-directions">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2">
+                                            <polygon points="3 11 22 2 13 21 11 13 3 11" />
+                                        </svg>
+                                        <span>Polatlar Şubesi Yol Tarifi</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-details">
+                            <div class="contact-card">
+                                <div class="contact-icon">📞</div>
+                                <div class="contact-text">
+                                    <h4>Bulvar Şubesi</h4>
+                                    <p><a href="tel:+905076273938">+90 (507) 627 39 38</a></p>
+                                </div>
+                            </div>
+
+                            <div class="contact-card">
+                                <div class="contact-icon">📞</div>
+                                <div class="contact-text">
+                                    <h4>Girne Şubesi</h4>
+                                    <p><a href="tel:+905317108978">+90 (531) 710 89 78</a></p>
+                                </div>
+                            </div>
+
+                            <div class="contact-card">
+                                <div class="contact-icon">
+                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                                    </svg>
+                                </div>
+                                <div class="contact-text">
+                                    <h4>Instagram</h4>
+                                    <p><a href="https://www.instagram.com/babscoffee.co/" target="_blank"
+                                            rel="noopener noreferrer" class="instagram-link">@babscoffee.co</a></p>
+                                </div>
+                            </div>
+
+                            <div class="contact-card">
+                                <div class="contact-icon">
+                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z">
+                                        </path>
+                                    </svg>
+                                </div>
+                                <div class="contact-text">
+                                    <h4>Facebook</h4>
+                                    <p><a href="https://www.facebook.com/people/Babs-Coffee/61559856625187/"
+                                            target="_blank" rel="noopener noreferrer" class="facebook-link">Bab's
+                                            Coffee</a></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Map / Location Card Visual -->
+                    <div class="location-map-wrapper reveal-right">
+                        <div class="map-card-container">
+                            <div class="map-visual-header">
+                                <div class="map-pin-badge">
+                                    <img src="assets/images/babslogo.jpg" alt="Bab's Coffee Logo" class="map-pin-logo">
+                                    <div>
+                                        <strong>Bab's Coffee Şubeleri</strong>
+                                        <small>Efeler / Aydın</small>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="map-visual-body">
+                                <img src="assets/images/bab.jpg" alt="Bab's Coffee Konumları" class="map-bg-preview">
+                                <div class="map-card-overlay">
+                                    <div class="map-info-box">
+                                        <div class="info-row">
+                                            <span> Bulvar Şubesi:</span>
+                                            <a href="https://maps.app.goo.gl/hsED7KrqcFPsirQB7" target="_blank">
+                                                <strong>Adnan Menderes
+                                                    Blv. 94/C, Efeler </strong> </a>
+                                        </div>
+                                        <div class="info-row">
+                                            <span> Girne Şubesi:</span>
+                                            <a href="https://maps.app.goo.gl/gx1DPXcfCDE48o9d7" target="_blank">
+                                                <strong>Girne Blv. No: 44 A, Efeler</strong> </a>
+                                        </div>
+                                        <div class="info-row">
+                                            <span> Polatlar Şubesi:</span>
+                                            <a href="https://maps.app.goo.gl/TLkvGVybGSXDt6jZ7" target="_blank">
+                                                <strong>İzmir Blv. No: 62 , Efeler</strong> </a>
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#hero" class="footer-logo">
+                        <img src="assets/images/babslogo.jpg" alt="Bab's Coffee Logo" class="brand-logo-img">
+                        <span class="logo-text">Bab's</span>
+                    </a>
+                    <p class="footer-tagline">“Let Coffee Connect Us.”</p>
+                    <p class="footer-subtext">Sıcak kahve kokusunun ve samimi sohbetlerin buluştuğu mahalle durağınız.
+                    </p>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Hızlı Menü</h4>
+                    <ul>
+                        <li><a href="#hero">Ana Sayfa</a></li>
+                        <li><a href="#about">Hakkımızda</a></li>
+                        <li><a href="#products">Ürünler</a></li>
+                        <li><a href="#gallery">Galeri</a></li>
+                        <li><a href="#location">Konum & İletişim</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-social">
+                    <h4>Sosyal Medya</h4>
+                    <p>Günlük duyurularımız ve özel anlarımız için bizi takip edin:</p>
+                    <div class="footer-social-btns">
+                        <a href="https://www.instagram.com/babscoffee.co/" target="_blank" rel="noopener noreferrer"
+                            class="btn-social-footer" title="Bab's Coffee Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                            <span>@babscoffee.co</span>
+                        </a>
+                        <a href="https://www.facebook.com/people/Babs-Coffee/61559856625187/" target="_blank"
+                            rel="noopener noreferrer" class="btn-social-footer" title="Bab's Coffee Facebook">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                            </svg>
+                            <span>Bab's Coffee</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Bab's Coffee.co Tüm Hakları Saklıdır.</p>
+                <p class="footer-credits">Şehrin Kahvecisi &bull; Nitelikli Kahve &bull; Güzel Anılar</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal for Gallery -->
+    <div class="lightbox-modal" id="lightboxModal" aria-hidden="true">
+        <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+        <div class="lightbox-content">
+            <button class="lightbox-close" id="lightboxClose" aria-label="Kapat">&times;</button>
+            <img src="" alt="" id="lightboxImg" class="lightbox-img">
+            <div class="lightbox-caption" id="lightboxCaption"></div>
+        </div>
+    </div>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>
